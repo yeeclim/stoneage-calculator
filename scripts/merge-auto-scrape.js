@@ -39,8 +39,9 @@ function extractScriptContent(html, id) {
 }
 
 // 획득 문구 "Lv120이상 X 환생|진화" -> { variant, src: X }. 120/130/140 구간은 보상 차이뿐이라 구분 안 함.
+// 사이트가 "Lv.120이상" 처럼 점을 찍어 쓰기도 한다 (2026-12 기준 58건) -> 점 선택적 허용.
 function variantOf(e) {
-  const m = String(e.obtain || '').match(/Lv\d+이상\s+(.+?)\s+(환생|진화)/);
+  const m = String(e.obtain || '').match(/Lv\.?\s*\d+\s*이상\s+(.+?)\s+(환생|진화)/);
   return m ? { variant: m[2], src: m[1] } : null;
 }
 
