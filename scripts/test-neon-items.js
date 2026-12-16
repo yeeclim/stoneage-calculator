@@ -34,8 +34,11 @@ assert.strictEqual(ids.size, items.length, '아이템 번호 중복');
 let withVariants = 0, withMats = 0, withPrice = 0;
 for (const it of items) {
   if (!it.name) fail(`${it.id}: 이름 없음`);
+  // 재료 줄('제작 재료', 재료명, 단계)을 표 행으로 읽으면 능력치·속성·마법이 모두 빈 변형이 생긴다
+  for (const v of it.variants || []) if (!Object.keys(v.stats).length && !v.attr && !v.magic) fail(`${it.id} ${it.name}: 빈 변형 행 ${v.no}`);
   if (!KNOWN.has(it.cat)) fail(`${it.id} ${it.name}: 화면 분류 묶음에 없는 분류 '${it.cat}' (기타로 보임)`);
-  if (!it.img || /^https?:/.test(it.img)) fail(`${it.id} ${it.name}: 이미지가 로컬이 아님 (${it.img})`);
+  if (!it.img && it.imgPending) { /* 사이트에도 이미지 없음('이미지 준비 중') - 화면은 그림 없이 보임 */ }
+  else if (!it.img || /^https?:/.test(it.img)) fail(`${it.id} ${it.name}: 이미지가 로컬이 아님 (${it.img})`);
   else if (!fs.existsSync(path.join(ROOT, it.img))) fail(`${it.id} ${it.name}: 이미지 파일 없음 ${it.img}`);
   // 능력치가 비면: 한 줄이 있었거나, 설명에 능력치 모양(공+5, 공[1~3])이 남아 있으면 못 읽은 것.
   // 능력치가 원래 없는 아이템도 있다 (펜던트 조각 목걸이 - 퀘스트 아이템)

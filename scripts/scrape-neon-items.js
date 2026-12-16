@@ -54,7 +54,9 @@ function tokens(html) {
   const body = html
     .replace(/<script[\s\S]*?<\/script>/g, '')
     .replace(/<style[\s\S]*?<\/style>/g, '')
-    .replace(/<!-- -->/g, '');
+    .replace(/<!-- -->/g, '')
+    // 이미지 없는 아이템은 이름 첫 글자를 넣은 자리표시 칸(role="img")이 온다 -> 이름으로 오인하지 않게 뺀다
+    .replace(/<div[^>]*role="img"[^>]*>[\s\S]*?<\/div>/g, '');
   return body.split(/<[^>]*>/).map(t => decode(t).trim()).filter(Boolean);
 }
 
@@ -93,6 +95,7 @@ function parseList(html) {
     if (!m) continue;
     const a = part.slice(0, part.indexOf('</a>') + 4);
     const img = (a.match(/src="(\/game\/items\/[^"]+)"/) || [])[1] || '';
+    const imgPending = !img && /aria-label="[^"]*이미지 준비 중/.test(a);   // 사이트에도 아직 이미지가 없음
     const tk = tokens(a);
     // [이름, 속성 표시?, 분류( · Lv.N), 능력치 한 줄?, 설명?]
     const name = tk.shift();
@@ -103,7 +106,7 @@ function parseList(html) {
     const desc = tk.filter(t => t !== statline).join(' ');
     // 분류 뒤는 보통 'Lv.N' 이지만 합성 목걸이처럼 '25종'(변형 수)이 오기도 한다
     const lv = /^Lv\./.test(lvText || '') ? lvText : '';
-    out.push({ no: m[1], name, attrTag, cat: cat || '', lv, statline, desc, img });
+    out.push({ no: m[1], name, attrTag, cat: cat || '', lv, statline, desc, img, imgPending });
   }
   return out;
 }
@@ -141,7 +144,9 @@ function parseDetail(html) {
     const cols = main.slice(tableAt + 1, hEnd + 1);
     const rows = [];
     i = hEnd + 1;
-    while (i + cols.length <= main.length) {
+    // 표는 '제작 재료' 앞에서 끝난다. 재료 단계가 숫자만("9")이라 행 끝 번호로 오인하지 않게 끊는다.
+    const tEnd = matAt > tableAt ? matAt : main.length;
+    while (i + cols.length <= tEnd) {
       const row = main.slice(i, i + cols.length);
       if (!/^\d+$/.test(row[row.length - 1])) break;
       rows.push(row);
@@ -149,13 +154,15 @@ function parseDetail(html) {
     }
     d.table = { cols, rows };
   }
-  // 제작 재료: "제작 재료" (+ 설명) 뒤로 [재료명, "N단계"] 쌍 - 표가 없는 아이템에도 있다
+  // 제작 재료: "제작 재료" (+ 설명) 뒤로 [재료명, 단계] 쌍 - 표가 없는 아이템에도 있다.
+  // 단계는 예전엔 "9단계", 2026-12 부터는 숫자만 "9" (재료명도 "가죽" -> "가죽의 성분").
+  const LV = /^(\d+)(?:단계)?$/;
   const mAt = main.indexOf('제작 재료', i);
   if (mAt >= 0) {
     let j = mAt + 1;
-    if (main[j] && !/^\d+단계$/.test(main[j + 1] || '')) { d.materialNote = main[j]; j++; }
+    if (main[j] && !LV.test(main[j + 1] || '')) { d.materialNote = main[j]; j++; }
     for (; j + 1 < main.length; j += 2) {
-      const lvm = main[j + 1].match(/^(\d+)단계$/);
+      const lvm = main[j + 1].match(LV);
       if (!lvm) break;
       d.materials.push({ name: main[j], lv: Number(lvm[1]) });
     }
@@ -230,7 +237,7 @@ if (require.main === module) (async () => {
       if (!html) { failed.push(it.no); continue; }
       const d = parseDetail(html);
       const variants = tableVariants(d.table);
-      const img = await localizeImage(it.img).catch(e => { console.warn(`이미지 실패 ${it.no}: ${e.message}`); return ''; });
+      const img = it.imgPending ? '' : await localizeImage(it.img).catch(e => { console.warn(`이미지 실패 ${it.no}: ${e.message}`); return ''; });
       out.push({
         id: it.no,
         name: it.name,
@@ -248,6 +255,7 @@ if (require.main === module) (async () => {
         materials: d.materials,
         materialNote: d.materialNote,
         img,
+        ...(it.imgPending ? { imgPending: true } : {}),
       });
       if (d.name && d.name !== it.name) console.warn(`이름 다름 ${it.no}: 목록 ${it.name} / 상세 ${d.name}`);
       if (d.cat && it.cat && d.cat !== it.cat) console.warn(`분류 다름 ${it.no} ${it.name}: 목록 ${it.cat} / 상세 ${d.cat}`);

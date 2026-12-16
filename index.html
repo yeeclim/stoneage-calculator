@@ -11901,6 +11901,7 @@ h1,h2,h3,.display{
     ['무기', ['도끼','클럽','창','활','부메랑','투척 도끼','투척 돌','맨손']],
     ['방어구', ['투구','갑옷']],
     ['장신구', ['목걸이','반지','귀걸이','팔찌','부적','악기','기타 장비']],
+    ['그 밖', ['날개']],
   ];
   const N_STAT_ORDER = ['공','방','순','내','크리','회피','명중','매력','행운','모든 내성','독','석화','잠','혼란','취함'];
   const nStatIdx = k => { const i = N_STAT_ORDER.indexOf(k); return i < 0 ? 99 : i; };
@@ -11954,7 +11955,8 @@ h1,h2,h3,.display{
     const keys = Object.keys(it.stats||{}).sort((a,b)=>nStatIdx(a)-nStatIdx(b));
     const pills = keys.map(k=>{
       const r = it.stats[k];
-      return `<span class="stat-pill ${r[0]>0?'pos':r[1]<0?'neg':''}${k===sortKey?' hl':''}"><b>${escHtml(k)}</b>${escHtml(nRange(r))}</span>`;
+      const pct = new RegExp(`${k}\\s?[+-][\\d.]+%`).test(it.statline||'') ? '%' : ''; // 이동속도+10% 같은 비율 능력치
+      return `<span class="stat-pill ${r[0]>0?'pos':r[1]<0?'neg':''}${k===sortKey?' hl':''}"><b>${escHtml(k)}</b>${escHtml(nRange(r))}${pct}</span>`;
     });
     if(it.hits) pills.push(`<span class="stat-pill" title="한 번 공격에 맞히는 횟수"><b>타수</b>x${escHtml(it.hits)}</span>`);
     const hasTable = (it.variants||[]).length > 1;
