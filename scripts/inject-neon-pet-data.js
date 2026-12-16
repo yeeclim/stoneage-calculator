@@ -3,7 +3,7 @@
  * <script id="pet-data-neon"> 블록에 통째로 주입(교체)한다. 블록이 없으면 pet-data-zero 바로 뒤에 만든다.
  *
  * 사용법:
- *   node scripts/scrape-neon.js            # neonine.cc -> neon_pets.json
+ *   node scripts/scrape-neon.js            # saneon.online -> neon_pets.json
  *   node scripts/build-neon-pet-data.js    # neon_pets.json -> neon_pet_data.json
  *   node scripts/inject-neon-pet-data.js   # neon_pet_data.json -> index.html
  *   node scripts/localize-images.js        # 이미지 -> images/pets/neon_*.png

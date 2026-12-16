@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * 네온(neonine.cc) 페트 도감 스크랩 -> scripts/neon_pets.json
+ * 네온(saneon.online) 페트 도감 스크랩 -> scripts/neon_pets.json
  *
  * 목록(/pets?page=N)에서 펫 번호를 모으고, 상세(/pets/<번호>)에서 초기치·성장률·환생 후
  * 능력치·탑승·속성 등을 읽는다. 받은 HTML 은 data/neon-cache/ 에 캐시해서(.gitignore 대상)

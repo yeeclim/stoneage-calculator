@@ -11456,7 +11456,7 @@ h1,h2,h3,.display{
 
   const ZERO_PETS = JSON.parse(document.getElementById('pet-data-zero').textContent);
   for(const p of ZERO_PETS){ p._cho = chosung(p.name); }
-  // 네온(neonine.cc) 도감. 환생 개체(환생얼룩우리 등)도 도감에 별도 펫으로 올라와 있어 형태 전환은 없다.
+  // 네온(saneon.online) 도감. 환생 개체(환생얼룩우리 등)도 도감에 별도 펫으로 올라와 있어 형태 전환은 없다.
   const NEON_PETS = document.getElementById('pet-data-neon') ? JSON.parse(document.getElementById('pet-data-neon').textContent) : [];
   for(const p of NEON_PETS){ p._cho = chosung(p.name); }
   const PETS_BY_TAB = { calc: PETS, compare: PETS, zero: ZERO_PETS, neon: NEON_PETS };
@@ -11504,7 +11504,7 @@ h1,h2,h3,.display{
     },
     neon: {
       title: '스톤에이지 네온 환각계산기',
-      subtitle: '네온(neonine.cc) 페트 도감 기준입니다. 원본계수·k는 도감의 S급 초기치(소수)·성장률에서 역산한 값이며, 실측 포획으로 검증되기 전이라 등급 확률은 참고용입니다.',
+      subtitle: '네온(saneon.online) 페트 도감 기준입니다. 원본계수·k는 도감의 S급 초기치(소수)·성장률에서 역산한 값이며, 실측 포획으로 검증되기 전이라 등급 확률은 참고용입니다.',
       badge: `도감 ${NEON_PETS.length}마리 · 등급계산 지원`
     }
   };
@@ -11516,7 +11516,7 @@ h1,h2,h3,.display{
   };
   TAB_TEXT.neonitems = {
     title: '스톤에이지 네온 아이템 도감',
-    subtitle: '네온(neonine.cc) 아이템 도감 기준입니다. 속성·마법 변형은 한 줄로 묶었고, 변형별 능력치와 제작 재료를 함께 봅니다.',
+    subtitle: '네온(saneon.online) 아이템 도감 기준입니다. 속성·마법 변형은 한 줄로 묶었고, 변형별 능력치와 제작 재료를 함께 봅니다.',
     badge: '아이템 도감'
   };
 
