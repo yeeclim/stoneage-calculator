@@ -36,7 +36,7 @@
     ],
     "totalGrowth": 4.74,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100250.png"
+    "img": "https://saneon.online/game/pets/100250.png"
   },
   {
     "no": "2",
@@ -71,8 +71,22 @@
       1.6
     ],
     "totalGrowth": 4.86,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100251.png"
+    "rebirth": {
+      "init": [
+        50.66,
+        9.89,
+        6.58,
+        8.11
+      ],
+      "growth": [
+        10.46,
+        2.04,
+        1.36,
+        1.67
+      ],
+      "totalGrowth": 5.07
+    },
+    "img": "https://saneon.online/game/pets/100251.png"
   },
   {
     "no": "3",
@@ -107,7 +121,7 @@
     ],
     "totalGrowth": 4.8,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100252.png"
+    "img": "https://saneon.online/game/pets/100252.png"
   },
   {
     "no": "4",
@@ -146,7 +160,7 @@
     ],
     "totalGrowth": 4.92,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100253.png"
+    "img": "https://saneon.online/game/pets/100253.png"
   },
   {
     "no": "5",
@@ -185,7 +199,7 @@
     ],
     "totalGrowth": 5.04,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100388.png"
+    "img": "https://saneon.online/game/pets/100388.png"
   },
   {
     "no": "6",
@@ -224,7 +238,7 @@
     ],
     "totalGrowth": 4.84,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100252.png"
+    "img": "https://saneon.online/game/pets/100252.png"
   },
   {
     "no": "726",
@@ -263,7 +277,7 @@
     ],
     "totalGrowth": 4.85,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100821.png"
+    "img": "https://saneon.online/game/pets/100821.png"
   },
   {
     "no": "727",
@@ -302,7 +316,43 @@
     ],
     "totalGrowth": 5.04,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100822.png"
+    "img": "https://saneon.online/game/pets/100822.png"
+  },
+  {
+    "no": "2308",
+    "name": "우리스타",
+    "family": "두리 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 녹우리 + 푸우리",
+    "attrs": [
+      [
+        "지",
+        4
+      ],
+      [
+        "수",
+        6
+      ]
+    ],
+    "init": [
+      59.75,
+      10.46,
+      8.83,
+      7.06
+    ],
+    "growth": [
+      11.35,
+      1.99,
+      1.68,
+      1.34
+    ],
+    "totalGrowth": 5.01,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110417.png"
   },
   {
     "no": "11",
@@ -341,7 +391,7 @@
     ],
     "totalGrowth": 4.34,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100254.png"
+    "img": "https://saneon.online/game/pets/100254.png"
   },
   {
     "no": "12",
@@ -379,8 +429,22 @@
       0.84
     ],
     "totalGrowth": 4.95,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100255.png"
+    "rebirth": {
+      "init": [
+        61.43,
+        11.79,
+        12.51,
+        5
+      ],
+      "growth": [
+        10.81,
+        2.07,
+        2.2,
+        0.88
+      ],
+      "totalGrowth": 5.15
+    },
+    "img": "https://saneon.online/game/pets/100255.png"
   },
   {
     "no": "13",
@@ -419,7 +483,7 @@
     ],
     "totalGrowth": 4.22,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100256.png"
+    "img": "https://saneon.online/game/pets/100256.png"
   },
   {
     "no": "14",
@@ -458,7 +522,7 @@
     ],
     "totalGrowth": 4.68,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100257.png"
+    "img": "https://saneon.online/game/pets/100257.png"
   },
   {
     "no": "15",
@@ -489,8 +553,22 @@
       1.16
     ],
     "totalGrowth": 4.84,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100258.png"
+    "rebirth": {
+      "init": [
+        58.56,
+        10.88,
+        9.42,
+        6.31
+      ],
+      "growth": [
+        11.13,
+        2.07,
+        1.79,
+        1.2
+      ],
+      "totalGrowth": 5.06
+    },
+    "img": "https://saneon.online/game/pets/100258.png"
   },
   {
     "no": "728",
@@ -526,7 +604,7 @@
     ],
     "totalGrowth": 4.74,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100823.png"
+    "img": "https://saneon.online/game/pets/100823.png"
   },
   {
     "no": "729",
@@ -562,7 +640,43 @@
     ],
     "totalGrowth": 4.67,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100824.png"
+    "img": "https://saneon.online/game/pets/100824.png"
+  },
+  {
+    "no": "730",
+    "name": "깡우비",
+    "family": "골드부비 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 6,
+    "grade": "일반",
+    "obtain": "페트합성: 푸비 + 푸이",
+    "attrs": [
+      [
+        "화",
+        6
+      ],
+      [
+        "풍",
+        4
+      ]
+    ],
+    "init": [
+      64.94,
+      11.99,
+      8.22,
+      7.56
+    ],
+    "growth": [
+      11.42,
+      2.11,
+      1.45,
+      1.33
+    ],
+    "totalGrowth": 4.89,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/100825.png"
   },
   {
     "no": "21",
@@ -598,7 +712,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100259.png"
+    "img": "https://saneon.online/game/pets/100259.png"
   },
   {
     "no": "22",
@@ -634,7 +748,7 @@
     ],
     "totalGrowth": 5.01,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100260.png"
+    "img": "https://saneon.online/game/pets/100260.png"
   },
   {
     "no": "23",
@@ -666,7 +780,7 @@
     ],
     "totalGrowth": 4.96,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100261.png"
+    "img": "https://saneon.online/game/pets/100261.png"
   },
   {
     "no": "24",
@@ -702,7 +816,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100262.png"
+    "img": "https://saneon.online/game/pets/100262.png"
   },
   {
     "no": "731",
@@ -738,7 +852,7 @@
     ],
     "totalGrowth": 5.01,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100826.png"
+    "img": "https://saneon.online/game/pets/100826.png"
   },
   {
     "no": "732",
@@ -774,7 +888,43 @@
     ],
     "totalGrowth": 5.08,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100827.png"
+    "img": "https://saneon.online/game/pets/100827.png"
+  },
+  {
+    "no": "733",
+    "name": "돌꼬비",
+    "family": "꼬미 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 꼬꼬미 + 푸미",
+    "attrs": [
+      [
+        "지",
+        5
+      ],
+      [
+        "풍",
+        5
+      ]
+    ],
+    "init": [
+      42,
+      8.43,
+      6.35,
+      6.51
+    ],
+    "growth": [
+      9.9,
+      1.99,
+      1.5,
+      1.53
+    ],
+    "totalGrowth": 5.02,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/100828.png"
   },
   {
     "no": "734",
@@ -810,7 +960,43 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100829.png"
+    "img": "https://saneon.online/game/pets/100829.png"
+  },
+  {
+    "no": "2310",
+    "name": "핑꼬비",
+    "family": "꼬미 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 꼬이미 + 푸미",
+    "attrs": [
+      [
+        "수",
+        6
+      ],
+      [
+        "화",
+        4
+      ]
+    ],
+    "init": [
+      56.25,
+      10.68,
+      8.09,
+      6.88
+    ],
+    "growth": [
+      10.69,
+      2.03,
+      1.54,
+      1.31
+    ],
+    "totalGrowth": 4.87,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110415.png"
   },
   {
     "no": "31",
@@ -847,8 +1033,22 @@
       2.08
     ],
     "totalGrowth": 5.01,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100263.png"
+    "rebirth": {
+      "init": [
+        33.54,
+        6.7,
+        4.22,
+        7.41
+      ],
+      "growth": [
+        9.44,
+        1.89,
+        1.19,
+        2.09
+      ],
+      "totalGrowth": 5.16
+    },
+    "img": "https://saneon.online/game/pets/100263.png"
   },
   {
     "no": "32",
@@ -886,7 +1086,7 @@
     ],
     "totalGrowth": 5.02,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100264.png"
+    "img": "https://saneon.online/game/pets/100264.png"
   },
   {
     "no": "33",
@@ -924,7 +1124,7 @@
     ],
     "totalGrowth": 4.75,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100265.png"
+    "img": "https://saneon.online/game/pets/100265.png"
   },
   {
     "no": "34",
@@ -962,7 +1162,42 @@
     ],
     "totalGrowth": 5.03,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100266.png"
+    "img": "https://saneon.online/game/pets/100266.png"
+  },
+  {
+    "no": "735",
+    "name": "포포",
+    "family": "오투투 계열",
+    "category": "퀘스트",
+    "ride": true,
+    "riders": [
+      "남꼬맹이",
+      "여꼬맹이"
+    ],
+    "slots": 6,
+    "grade": "일반",
+    "obtain": "페트합성: 푸투 + 노투투",
+    "attrs": [
+      [
+        "화",
+        10
+      ]
+    ],
+    "init": [
+      43.82,
+      8.42,
+      5.11,
+      9.32
+    ],
+    "growth": [
+      9.81,
+      1.88,
+      1.14,
+      2.09
+    ],
+    "totalGrowth": 5.11,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/100830.png"
   },
   {
     "no": "736",
@@ -1000,7 +1235,7 @@
     ],
     "totalGrowth": 4.91,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100831.png"
+    "img": "https://saneon.online/game/pets/100831.png"
   },
   {
     "no": "737",
@@ -1038,7 +1273,7 @@
     ],
     "totalGrowth": 5,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100832.png"
+    "img": "https://saneon.online/game/pets/100832.png"
   },
   {
     "no": "738",
@@ -1076,7 +1311,7 @@
     ],
     "totalGrowth": 4.92,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100833.png"
+    "img": "https://saneon.online/game/pets/100833.png"
   },
   {
     "no": "2861",
@@ -1112,7 +1347,165 @@
     ],
     "totalGrowth": 5.18,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/115028.png"
+    "img": "https://saneon.online/game/pets/115028.png"
+  },
+  {
+    "no": "5000",
+    "name": "[진]푸푸",
+    "family": "오투투 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "푸푸 진화",
+    "attrs": [
+      [
+        "지",
+        3
+      ],
+      [
+        "풍",
+        7
+      ]
+    ],
+    "init": [
+      21.65,
+      4.13,
+      2.73,
+      4.94
+    ],
+    "growth": [
+      9.24,
+      1.76,
+      1.16,
+      2.11
+    ],
+    "totalGrowth": 5.04,
+    "rebirth": {
+      "init": [
+        33.63,
+        6.71,
+        4.23,
+        7.51
+      ],
+      "growth": [
+        9.47,
+        1.89,
+        1.19,
+        2.11
+      ],
+      "totalGrowth": 5.19
+    },
+    "img": "https://saneon.online/game/pets/110108.png"
+  },
+  {
+    "no": "5001",
+    "name": "[진]우푸",
+    "family": "오투투 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "우푸 진화",
+    "attrs": [
+      [
+        "화",
+        6
+      ],
+      [
+        "풍",
+        4
+      ]
+    ],
+    "init": [
+      25.73,
+      4.95,
+      2.96,
+      5.74
+    ],
+    "growth": [
+      9.52,
+      1.83,
+      1.1,
+      2.12
+    ],
+    "totalGrowth": 5.05,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110109.png"
+  },
+  {
+    "no": "5002",
+    "name": "[진]투투",
+    "family": "오투투 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "투투 진화",
+    "attrs": [
+      [
+        "지",
+        3
+      ],
+      [
+        "수",
+        7
+      ]
+    ],
+    "init": [
+      32.68,
+      5.51,
+      3.91,
+      5.82
+    ],
+    "growth": [
+      10.29,
+      1.74,
+      1.23,
+      1.83
+    ],
+    "totalGrowth": 4.8,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110107.png"
+  },
+  {
+    "no": "5003",
+    "name": "[진]오투투",
+    "family": "오투투 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "오투투 진화",
+    "attrs": [
+      [
+        "지",
+        6
+      ],
+      [
+        "풍",
+        4
+      ]
+    ],
+    "init": [
+      35,
+      6.38,
+      5.3,
+      7.3
+    ],
+    "growth": [
+      9.36,
+      1.71,
+      1.42,
+      1.95
+    ],
+    "totalGrowth": 5.07,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110106.png"
   },
   {
     "no": "41",
@@ -1149,7 +1542,7 @@
     ],
     "totalGrowth": 4.73,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100267.png"
+    "img": "https://saneon.online/game/pets/100267.png"
   },
   {
     "no": "42",
@@ -1190,7 +1583,7 @@
     ],
     "totalGrowth": 4.76,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100268.png"
+    "img": "https://saneon.online/game/pets/100268.png"
   },
   {
     "no": "43",
@@ -1231,7 +1624,7 @@
     ],
     "totalGrowth": 4.75,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100269.png"
+    "img": "https://saneon.online/game/pets/100269.png"
   },
   {
     "no": "44",
@@ -1272,7 +1665,48 @@
     ],
     "totalGrowth": 4.79,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100270.png"
+    "img": "https://saneon.online/game/pets/100270.png"
+  },
+  {
+    "no": "739",
+    "name": "베로노크",
+    "family": "베론 계열",
+    "category": "퀘스트",
+    "ride": true,
+    "riders": [
+      "남꼬맹이",
+      "석기미남",
+      "여꼬맹이",
+      "물개소녀"
+    ],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 베톤 + 베로바드",
+    "attrs": [
+      [
+        "화",
+        4
+      ],
+      [
+        "풍",
+        6
+      ]
+    ],
+    "init": [
+      49.04,
+      6.98,
+      9.62,
+      5.15
+    ],
+    "growth": [
+      11.09,
+      1.58,
+      2.18,
+      1.16
+    ],
+    "totalGrowth": 4.92,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/100834.png"
   },
   {
     "no": "740",
@@ -1313,7 +1747,7 @@
     ],
     "totalGrowth": 4.89,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100835.png"
+    "img": "https://saneon.online/game/pets/100835.png"
   },
   {
     "no": "741",
@@ -1354,7 +1788,7 @@
     ],
     "totalGrowth": 4.95,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100836.png"
+    "img": "https://saneon.online/game/pets/100836.png"
   },
   {
     "no": "742",
@@ -1395,7 +1829,43 @@
     ],
     "totalGrowth": 4.8,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100837.png"
+    "img": "https://saneon.online/game/pets/100837.png"
+  },
+  {
+    "no": "2281",
+    "name": "베노미",
+    "family": "베론 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 베톤 + 베노투리",
+    "attrs": [
+      [
+        "지",
+        7
+      ],
+      [
+        "풍",
+        3
+      ]
+    ],
+    "init": [
+      57.66,
+      8.45,
+      11.48,
+      5.7
+    ],
+    "growth": [
+      11.41,
+      1.67,
+      2.27,
+      1.13
+    ],
+    "totalGrowth": 5.07,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110421.png"
   },
   {
     "no": "51",
@@ -1433,7 +1903,7 @@
     ],
     "totalGrowth": 4.92,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100271.png"
+    "img": "https://saneon.online/game/pets/100271.png"
   },
   {
     "no": "52",
@@ -1472,7 +1942,7 @@
     ],
     "totalGrowth": 4.98,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100272.png"
+    "img": "https://saneon.online/game/pets/100272.png"
   },
   {
     "no": "53",
@@ -1511,7 +1981,7 @@
     ],
     "totalGrowth": 5.05,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100273.png"
+    "img": "https://saneon.online/game/pets/100273.png"
   },
   {
     "no": "54",
@@ -1559,8 +2029,22 @@
       0.48
     ],
     "totalGrowth": 4.96,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100274.png"
+    "rebirth": {
+      "init": [
+        48.99,
+        9.25,
+        13.54,
+        2.36
+      ],
+      "growth": [
+        10.12,
+        1.91,
+        2.8,
+        0.49
+      ],
+      "totalGrowth": 5.19
+    },
+    "img": "https://saneon.online/game/pets/100274.png"
   },
   {
     "no": "743",
@@ -1595,7 +2079,46 @@
     ],
     "totalGrowth": 4.9,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100838.png"
+    "img": "https://saneon.online/game/pets/100838.png"
+  },
+  {
+    "no": "744",
+    "name": "꼬북이",
+    "family": "돌북이 계열",
+    "category": "퀘스트",
+    "ride": true,
+    "riders": [
+      "석기미남",
+      "몸짱아줌마"
+    ],
+    "slots": 6,
+    "grade": "일반",
+    "obtain": "페트합성: 물북이 + 킹북이",
+    "attrs": [
+      [
+        "지",
+        9
+      ],
+      [
+        "풍",
+        1
+      ]
+    ],
+    "init": [
+      59,
+      11.06,
+      11.96,
+      2.25
+    ],
+    "growth": [
+      11.21,
+      2.1,
+      2.27,
+      0.43
+    ],
+    "totalGrowth": 4.8,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/100839.png"
   },
   {
     "no": "746",
@@ -1634,7 +2157,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100841.png"
+    "img": "https://saneon.online/game/pets/100841.png"
   },
   {
     "no": "61",
@@ -1675,7 +2198,7 @@
     ],
     "totalGrowth": 4.95,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100275.png"
+    "img": "https://saneon.online/game/pets/100275.png"
   },
   {
     "no": "62",
@@ -1716,7 +2239,7 @@
     ],
     "totalGrowth": 4.92,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100276.png"
+    "img": "https://saneon.online/game/pets/100276.png"
   },
   {
     "no": "63",
@@ -1757,7 +2280,7 @@
     ],
     "totalGrowth": 5.03,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100277.png"
+    "img": "https://saneon.online/game/pets/100277.png"
   },
   {
     "no": "64",
@@ -1798,7 +2321,7 @@
     ],
     "totalGrowth": 4.83,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100278.png"
+    "img": "https://saneon.online/game/pets/100278.png"
   },
   {
     "no": "65",
@@ -1834,7 +2357,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100393.png"
+    "img": "https://saneon.online/game/pets/100393.png"
   },
   {
     "no": "747",
@@ -1870,7 +2393,7 @@
     ],
     "totalGrowth": 5.01,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100842.png"
+    "img": "https://saneon.online/game/pets/100842.png"
   },
   {
     "no": "748",
@@ -1906,7 +2429,7 @@
     ],
     "totalGrowth": 4.94,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100843.png"
+    "img": "https://saneon.online/game/pets/100843.png"
   },
   {
     "no": "749",
@@ -1942,7 +2465,79 @@
     ],
     "totalGrowth": 4.94,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100844.png"
+    "img": "https://saneon.online/game/pets/100844.png"
+  },
+  {
+    "no": "2247",
+    "name": "뉴로아",
+    "family": "네고스 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 골드곤 + 타로아",
+    "attrs": [
+      [
+        "지",
+        5
+      ],
+      [
+        "수",
+        5
+      ]
+    ],
+    "init": [
+      61.44,
+      9.83,
+      9.77,
+      6.5
+    ],
+    "growth": [
+      11.67,
+      1.87,
+      1.86,
+      1.24
+    ],
+    "totalGrowth": 4.96,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110423.png"
+  },
+  {
+    "no": "2248",
+    "name": "펑드곤",
+    "family": "네고스 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 골드곤 + 기고아",
+    "attrs": [
+      [
+        "수",
+        4
+      ],
+      [
+        "화",
+        6
+      ]
+    ],
+    "init": [
+      60.38,
+      11.22,
+      8.47,
+      6.56
+    ],
+    "growth": [
+      11.47,
+      2.13,
+      1.61,
+      1.25
+    ],
+    "totalGrowth": 4.99,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110424.png"
   },
   {
     "no": "71",
@@ -1993,7 +2588,7 @@
     ],
     "totalGrowth": 5.1,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100279.png"
+    "img": "https://saneon.online/game/pets/100279.png"
   },
   {
     "no": "72",
@@ -2036,7 +2631,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100280.png"
+    "img": "https://saneon.online/game/pets/100280.png"
   },
   {
     "no": "73",
@@ -2085,7 +2680,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100281.png"
+    "img": "https://saneon.online/game/pets/100281.png"
   },
   {
     "no": "74",
@@ -2124,7 +2719,7 @@
     ],
     "totalGrowth": 5.06,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100282.png"
+    "img": "https://saneon.online/game/pets/100282.png"
   },
   {
     "no": "750",
@@ -2156,7 +2751,7 @@
     ],
     "totalGrowth": 4.89,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100845.png"
+    "img": "https://saneon.online/game/pets/100845.png"
   },
   {
     "no": "751",
@@ -2192,7 +2787,7 @@
     ],
     "totalGrowth": 5.01,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100846.png"
+    "img": "https://saneon.online/game/pets/100846.png"
   },
   {
     "no": "2243",
@@ -2247,7 +2842,43 @@
     ],
     "totalGrowth": 4.87,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110200.png"
+    "img": "https://saneon.online/game/pets/110200.png"
+  },
+  {
+    "no": "2244",
+    "name": "푸루바",
+    "family": "라고고 계열",
+    "category": "퀘스트",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 라루루 + 푸고고",
+    "attrs": [
+      [
+        "지",
+        7
+      ],
+      [
+        "풍",
+        3
+      ]
+    ],
+    "init": [
+      51.88,
+      9.72,
+      9.38,
+      7.25
+    ],
+    "growth": [
+      9.86,
+      1.85,
+      1.78,
+      1.38
+    ],
+    "totalGrowth": 5.01,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110426.png"
   },
   {
     "no": "2897",
@@ -2301,8 +2932,22 @@
       1.42
     ],
     "totalGrowth": 4.95,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110665.png"
+    "rebirth": {
+      "init": [
+        58,
+        10.89,
+        8.53,
+        7.63
+      ],
+      "growth": [
+        11.02,
+        2.07,
+        1.62,
+        1.45
+      ],
+      "totalGrowth": 5.14
+    },
+    "img": "https://saneon.online/game/pets/110665.png"
   },
   {
     "no": "81",
@@ -2347,7 +2992,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100283.png"
+    "img": "https://saneon.online/game/pets/100283.png"
   },
   {
     "no": "82",
@@ -2388,7 +3033,7 @@
     ],
     "totalGrowth": 4.78,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100284.png"
+    "img": "https://saneon.online/game/pets/100284.png"
   },
   {
     "no": "83",
@@ -2429,7 +3074,7 @@
     ],
     "totalGrowth": 4.93,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100285.png"
+    "img": "https://saneon.online/game/pets/100285.png"
   },
   {
     "no": "84",
@@ -2470,7 +3115,7 @@
     ],
     "totalGrowth": 4.8,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100286.png"
+    "img": "https://saneon.online/game/pets/100286.png"
   },
   {
     "no": "85",
@@ -2511,7 +3156,7 @@
     ],
     "totalGrowth": 5.2,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100389.png"
+    "img": "https://saneon.online/game/pets/100389.png"
   },
   {
     "no": "86",
@@ -2552,7 +3197,7 @@
     ],
     "totalGrowth": 4.82,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100390.png"
+    "img": "https://saneon.online/game/pets/100390.png"
   },
   {
     "no": "87",
@@ -2593,7 +3238,7 @@
     ],
     "totalGrowth": 4.75,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100391.png"
+    "img": "https://saneon.online/game/pets/100391.png"
   },
   {
     "no": "88",
@@ -2634,7 +3279,7 @@
     ],
     "totalGrowth": 4.98,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100392.png"
+    "img": "https://saneon.online/game/pets/100392.png"
   },
   {
     "no": "2302",
@@ -2670,7 +3315,219 @@
     ],
     "totalGrowth": 4.77,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/102161.png"
+    "img": "https://saneon.online/game/pets/102161.png"
+  },
+  {
+    "no": "2992",
+    "name": "골카스",
+    "family": "카타르카스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 코로카스 + 아이카스",
+    "attrs": [
+      [
+        "수",
+        5
+      ],
+      [
+        "화",
+        5
+      ]
+    ],
+    "init": [
+      55,
+      9.46,
+      13.39,
+      3
+    ],
+    "growth": [
+      10.45,
+      1.8,
+      2.54,
+      0.57
+    ],
+    "totalGrowth": 4.91,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110431.png"
+  },
+  {
+    "no": "2993",
+    "name": "굴가스",
+    "family": "카타르카스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 램가스 + 아이카스",
+    "attrs": [
+      [
+        "지",
+        5
+      ],
+      [
+        "풍",
+        5
+      ]
+    ],
+    "init": [
+      53.13,
+      9.38,
+      13.65,
+      3.13
+    ],
+    "growth": [
+      10.09,
+      1.78,
+      2.59,
+      0.59
+    ],
+    "totalGrowth": 4.97,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110429.png"
+  },
+  {
+    "no": "2994",
+    "name": "로로카스",
+    "family": "카타르카스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 코로카스 + 로기안",
+    "attrs": [
+      [
+        "지",
+        8
+      ],
+      [
+        "풍",
+        2
+      ]
+    ],
+    "init": [
+      53.63,
+      9.26,
+      13.59,
+      3.06
+    ],
+    "growth": [
+      10.19,
+      1.76,
+      2.58,
+      0.58
+    ],
+    "totalGrowth": 4.92,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110430.png"
+  },
+  {
+    "no": "2995",
+    "name": "쿨코카스",
+    "family": "카타르카스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 골카스 + 로로카스",
+    "attrs": [
+      [
+        "수",
+        10
+      ]
+    ],
+    "init": [
+      64.69,
+      9.93,
+      13.65,
+      2.69
+    ],
+    "growth": [
+      12.29,
+      1.89,
+      2.59,
+      0.51
+    ],
+    "totalGrowth": 4.99,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110432.png"
+  },
+  {
+    "no": "2996",
+    "name": "엘로가스",
+    "family": "카타르카스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 골카스 + 굴가스",
+    "attrs": [
+      [
+        "지",
+        3
+      ],
+      [
+        "풍",
+        7
+      ]
+    ],
+    "init": [
+      59.5,
+      10.44,
+      13.81,
+      2.88
+    ],
+    "growth": [
+      11.31,
+      1.98,
+      2.62,
+      0.55
+    ],
+    "totalGrowth": 5.15,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110433.png"
+  },
+  {
+    "no": "3795",
+    "name": "파이카스",
+    "family": "카타르카스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트합성: 쿨코카스 + 엘로가스",
+    "attrs": [
+      [
+        "화",
+        9
+      ],
+      [
+        "풍",
+        1
+      ]
+    ],
+    "init": [
+      60.5,
+      13.04,
+      11.91,
+      2.75
+    ],
+    "growth": [
+      11.5,
+      2.48,
+      2.26,
+      0.52
+    ],
+    "totalGrowth": 5.26,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110434.png"
   },
   {
     "no": "91",
@@ -2707,8 +3564,22 @@
       1.06
     ],
     "totalGrowth": 4.95,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100287.png"
+    "rebirth": {
+      "init": [
+        55.19,
+        12.6,
+        8.49,
+        5.75
+      ],
+      "growth": [
+        10.49,
+        2.39,
+        1.61,
+        1.09
+      ],
+      "totalGrowth": 5.1
+    },
+    "img": "https://saneon.online/game/pets/100287.png"
   },
   {
     "no": "92",
@@ -2758,8 +3629,22 @@
       1.22
     ],
     "totalGrowth": 5.01,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100288.png"
+    "rebirth": {
+      "init": [
+        66.27,
+        14.64,
+        9.23,
+        7.61
+      ],
+      "growth": [
+        10.85,
+        2.4,
+        1.51,
+        1.25
+      ],
+      "totalGrowth": 5.16
+    },
+    "img": "https://saneon.online/game/pets/100288.png"
   },
   {
     "no": "93",
@@ -2801,7 +3686,7 @@
     ],
     "totalGrowth": 5.12,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100289.png"
+    "img": "https://saneon.online/game/pets/100289.png"
   },
   {
     "no": "94",
@@ -2836,8 +3721,22 @@
       1.23
     ],
     "totalGrowth": 5.08,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100290.png"
+    "rebirth": {
+      "init": [
+        58.39,
+        14.07,
+        8.48,
+        7.09
+      ],
+      "growth": [
+        10.27,
+        2.48,
+        1.49,
+        1.25
+      ],
+      "totalGrowth": 5.21
+    },
+    "img": "https://saneon.online/game/pets/100290.png"
   },
   {
     "no": "95",
@@ -2879,7 +3778,7 @@
     ],
     "totalGrowth": 5.1,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100394.png"
+    "img": "https://saneon.online/game/pets/100394.png"
   },
   {
     "no": "754",
@@ -2928,7 +3827,7 @@
     ],
     "totalGrowth": 5.08,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100849.png"
+    "img": "https://saneon.online/game/pets/100849.png"
   },
   {
     "no": "755",
@@ -2967,7 +3866,7 @@
     ],
     "totalGrowth": 5.1,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100850.png"
+    "img": "https://saneon.online/game/pets/100850.png"
   },
   {
     "no": "756",
@@ -3016,7 +3915,7 @@
     ],
     "totalGrowth": 4.96,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100851.png"
+    "img": "https://saneon.online/game/pets/100851.png"
   },
   {
     "no": "2379",
@@ -3051,8 +3950,236 @@
       1.39
     ],
     "totalGrowth": 4.99,
+    "rebirth": {
+      "init": [
+        59.27,
+        13.22,
+        7.88,
+        8.37
+      ],
+      "growth": [
+        10.43,
+        2.33,
+        1.39,
+        1.47
+      ],
+      "totalGrowth": 5.18
+    },
+    "img": "https://saneon.online/game/pets/102214.png"
+  },
+  {
+    "no": "5004",
+    "name": "[진]리비노",
+    "family": "얀기로 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "리비노 진화",
+    "attrs": [
+      [
+        "지",
+        10
+      ]
+    ],
+    "init": [
+      47.67,
+      11.02,
+      7.25,
+      4.95
+    ],
+    "growth": [
+      10.26,
+      2.37,
+      1.56,
+      1.06
+    ],
+    "totalGrowth": 5,
+    "rebirth": {
+      "init": [
+        55.44,
+        12.79,
+        8.57,
+        5.75
+      ],
+      "growth": [
+        10.53,
+        2.43,
+        1.63,
+        1.09
+      ],
+      "totalGrowth": 5.15
+    },
+    "img": "https://saneon.online/game/pets/110096.png"
+  },
+  {
+    "no": "5005",
+    "name": "[진]얀기로",
+    "family": "얀기로 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "얀기로 진화",
+    "attrs": [
+      [
+        "수",
+        3
+      ],
+      [
+        "화",
+        7
+      ]
+    ],
+    "init": [
+      64.82,
+      14.5,
+      8.83,
+      7.47
+    ],
+    "growth": [
+      10.62,
+      2.38,
+      1.45,
+      1.22
+    ],
+    "totalGrowth": 5.04,
+    "rebirth": {
+      "init": [
+        66.48,
+        14.86,
+        9.25,
+        7.61
+      ],
+      "growth": [
+        10.89,
+        2.43,
+        1.51,
+        1.25
+      ],
+      "totalGrowth": 5.2
+    },
+    "img": "https://saneon.online/game/pets/110092.png"
+  },
+  {
+    "no": "5006",
+    "name": "[진]반보로",
+    "family": "얀기로 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "반보로 진화",
+    "attrs": [
+      [
+        "화",
+        5
+      ],
+      [
+        "풍",
+        5
+      ]
+    ],
+    "init": [
+      57.85,
+      13.77,
+      8.06,
+      7.49
+    ],
+    "growth": [
+      10.18,
+      2.42,
+      1.42,
+      1.32
+    ],
+    "totalGrowth": 5.16,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/102214.png"
+    "img": "https://saneon.online/game/pets/110094.png"
+  },
+  {
+    "no": "5007",
+    "name": "[진]반기노",
+    "family": "얀기로 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "반기노 진화",
+    "attrs": [
+      [
+        "화",
+        10
+      ]
+    ],
+    "init": [
+      52.98,
+      12.91,
+      7.53,
+      6.44
+    ],
+    "growth": [
+      10.09,
+      2.46,
+      1.43,
+      1.23
+    ],
+    "totalGrowth": 5.12,
+    "rebirth": {
+      "init": [
+        58.59,
+        14.27,
+        8.5,
+        7.09
+      ],
+      "growth": [
+        10.31,
+        2.51,
+        1.5,
+        1.25
+      ],
+      "totalGrowth": 5.25
+    },
+    "img": "https://saneon.online/game/pets/110095.png"
+  },
+  {
+    "no": "5008",
+    "name": "[진]부르돈",
+    "family": "얀기로 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "부르돈 진화",
+    "attrs": [
+      [
+        "화",
+        2
+      ],
+      [
+        "풍",
+        8
+      ]
+    ],
+    "init": [
+      53.94,
+      12.27,
+      7.21,
+      7.56
+    ],
+    "growth": [
+      10.25,
+      2.33,
+      1.37,
+      1.44
+    ],
+    "totalGrowth": 5.14,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110093.png"
   },
   {
     "no": "101",
@@ -3088,7 +4215,7 @@
     ],
     "totalGrowth": 4.93,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100291.png"
+    "img": "https://saneon.online/game/pets/100291.png"
   },
   {
     "no": "102",
@@ -3124,7 +4251,7 @@
     ],
     "totalGrowth": 4.86,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100292.png"
+    "img": "https://saneon.online/game/pets/100292.png"
   },
   {
     "no": "103",
@@ -3160,7 +4287,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100293.png"
+    "img": "https://saneon.online/game/pets/100293.png"
   },
   {
     "no": "104",
@@ -3196,7 +4323,7 @@
     ],
     "totalGrowth": 4.94,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100294.png"
+    "img": "https://saneon.online/game/pets/100294.png"
   },
   {
     "no": "111",
@@ -3232,7 +4359,7 @@
     ],
     "totalGrowth": 5.15,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100295.png"
+    "img": "https://saneon.online/game/pets/100295.png"
   },
   {
     "no": "112",
@@ -3268,7 +4395,7 @@
     ],
     "totalGrowth": 5.1,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100296.png"
+    "img": "https://saneon.online/game/pets/100296.png"
   },
   {
     "no": "113",
@@ -3304,7 +4431,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100297.png"
+    "img": "https://saneon.online/game/pets/100297.png"
   },
   {
     "no": "114",
@@ -3336,7 +4463,7 @@
     ],
     "totalGrowth": 4.98,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100298.png"
+    "img": "https://saneon.online/game/pets/100298.png"
   },
   {
     "no": "141",
@@ -3387,7 +4514,7 @@
     ],
     "totalGrowth": 4.85,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100307.png"
+    "img": "https://saneon.online/game/pets/100307.png"
   },
   {
     "no": "142",
@@ -3430,7 +4557,7 @@
     ],
     "totalGrowth": 4.79,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100308.png"
+    "img": "https://saneon.online/game/pets/100308.png"
   },
   {
     "no": "143",
@@ -3473,7 +4600,7 @@
     ],
     "totalGrowth": 4.83,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100309.png"
+    "img": "https://saneon.online/game/pets/100309.png"
   },
   {
     "no": "144",
@@ -3522,7 +4649,7 @@
     ],
     "totalGrowth": 4.93,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100310.png"
+    "img": "https://saneon.online/game/pets/100310.png"
   },
   {
     "no": "2202",
@@ -3556,7 +4683,7 @@
     ],
     "totalGrowth": 4.63,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110034.png"
+    "img": "https://saneon.online/game/pets/110034.png"
   },
   {
     "no": "2262",
@@ -3592,7 +4719,7 @@
     ],
     "totalGrowth": 5.04,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110024.png"
+    "img": "https://saneon.online/game/pets/110024.png"
   },
   {
     "no": "171",
@@ -3628,7 +4755,7 @@
     ],
     "totalGrowth": 4.96,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100319.png"
+    "img": "https://saneon.online/game/pets/100319.png"
   },
   {
     "no": "172",
@@ -3664,7 +4791,7 @@
     ],
     "totalGrowth": 4.69,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100320.png"
+    "img": "https://saneon.online/game/pets/100320.png"
   },
   {
     "no": "173",
@@ -3699,8 +4826,22 @@
       1.12
     ],
     "totalGrowth": 4.96,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100321.png"
+    "rebirth": {
+      "init": [
+        61.09,
+        11.45,
+        11.21,
+        6.55
+      ],
+      "growth": [
+        10.75,
+        2.01,
+        1.97,
+        1.15
+      ],
+      "totalGrowth": 5.14
+    },
+    "img": "https://saneon.online/game/pets/100321.png"
   },
   {
     "no": "174",
@@ -3736,7 +4877,7 @@
     ],
     "totalGrowth": 4.85,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100322.png"
+    "img": "https://saneon.online/game/pets/100322.png"
   },
   {
     "no": "175",
@@ -3772,7 +4913,7 @@
     ],
     "totalGrowth": 4.94,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100395.png"
+    "img": "https://saneon.online/game/pets/100395.png"
   },
   {
     "no": "181",
@@ -3813,7 +4954,7 @@
     ],
     "totalGrowth": 5.02,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100323.png"
+    "img": "https://saneon.online/game/pets/100323.png"
   },
   {
     "no": "182",
@@ -3854,7 +4995,7 @@
     ],
     "totalGrowth": 5.24,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100324.png"
+    "img": "https://saneon.online/game/pets/100324.png"
   },
   {
     "no": "183",
@@ -3895,7 +5036,7 @@
     ],
     "totalGrowth": 5.15,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100325.png"
+    "img": "https://saneon.online/game/pets/100325.png"
   },
   {
     "no": "184",
@@ -3936,7 +5077,7 @@
     ],
     "totalGrowth": 5.23,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100326.png"
+    "img": "https://saneon.online/game/pets/100326.png"
   },
   {
     "no": "191",
@@ -3986,8 +5127,22 @@
       1.58
     ],
     "totalGrowth": 5.01,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100327.png"
+    "rebirth": {
+      "init": [
+        57.07,
+        11.75,
+        7.6,
+        9.04
+      ],
+      "growth": [
+        10.43,
+        2.15,
+        1.39,
+        1.65
+      ],
+      "totalGrowth": 5.18
+    },
+    "img": "https://saneon.online/game/pets/100327.png"
   },
   {
     "no": "192",
@@ -4037,8 +5192,22 @@
       1.67
     ],
     "totalGrowth": 5.08,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100328.png"
+    "rebirth": {
+      "init": [
+        52.63,
+        11.48,
+        7.03,
+        9.19
+      ],
+      "growth": [
+        10,
+        2.18,
+        1.34,
+        1.75
+      ],
+      "totalGrowth": 5.26
+    },
+    "img": "https://saneon.online/game/pets/100328.png"
   },
   {
     "no": "193",
@@ -4088,8 +5257,22 @@
       1.64
     ],
     "totalGrowth": 5.04,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100329.png"
+    "rebirth": {
+      "init": [
+        49.86,
+        11,
+        6.73,
+        8.64
+      ],
+      "growth": [
+        9.87,
+        2.18,
+        1.33,
+        1.71
+      ],
+      "totalGrowth": 5.22
+    },
+    "img": "https://saneon.online/game/pets/100329.png"
   },
   {
     "no": "194",
@@ -4140,7 +5323,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100330.png"
+    "img": "https://saneon.online/game/pets/100330.png"
   },
   {
     "no": "776",
@@ -4188,8 +5371,22 @@
       1.58
     ],
     "totalGrowth": 5.09,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100871.png"
+    "rebirth": {
+      "init": [
+        59.15,
+        12.05,
+        7.67,
+        9.04
+      ],
+      "growth": [
+        10.81,
+        2.2,
+        1.4,
+        1.65
+      ],
+      "totalGrowth": 5.25
+    },
+    "img": "https://saneon.online/game/pets/100871.png"
   },
   {
     "no": "778",
@@ -4237,8 +5434,22 @@
       1.57
     ],
     "totalGrowth": 5.04,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100873.png"
+    "rebirth": {
+      "init": [
+        55.06,
+        11.49,
+        7.38,
+        8.63
+      ],
+      "growth": [
+        10.46,
+        2.18,
+        1.4,
+        1.64
+      ],
+      "totalGrowth": 5.22
+    },
+    "img": "https://saneon.online/game/pets/100873.png"
   },
   {
     "no": "2351",
@@ -4287,7 +5498,7 @@
     ],
     "totalGrowth": 5.06,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/115001.png"
+    "img": "https://saneon.online/game/pets/115001.png"
   },
   {
     "no": "2878",
@@ -4335,8 +5546,58 @@
       1.64
     ],
     "totalGrowth": 5.14,
+    "rebirth": {
+      "init": [
+        58.86,
+        12.65,
+        7.79,
+        9.72
+      ],
+      "growth": [
+        10.36,
+        2.23,
+        1.37,
+        1.71
+      ],
+      "totalGrowth": 5.31
+    },
+    "img": "https://saneon.online/game/pets/117105.png"
+  },
+  {
+    "no": "2985",
+    "name": "퓨라라",
+    "family": "베르가 계열",
+    "category": "스페셜",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "디스코드 퀴즈 상품 페트 상자",
+    "attrs": [
+      [
+        "수",
+        8
+      ],
+      [
+        "화",
+        2
+      ]
+    ],
+    "init": [
+      54.06,
+      11.42,
+      6.75,
+      8.75
+    ],
+    "growth": [
+      10.27,
+      2.17,
+      1.28,
+      1.66
+    ],
+    "totalGrowth": 5.11,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/117105.png"
+    "img": "https://saneon.online/game/pets/115062.png"
   },
   {
     "no": "3021",
@@ -4385,7 +5646,193 @@
     ],
     "totalGrowth": 5.08,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/114445.png"
+    "img": "https://saneon.online/game/pets/114445.png"
+  },
+  {
+    "no": "5009",
+    "name": "[진]베르가",
+    "family": "베르가 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "베르가 진화",
+    "attrs": [
+      [
+        "지",
+        6
+      ],
+      [
+        "수",
+        4
+      ]
+    ],
+    "init": [
+      47.28,
+      9.61,
+      6.37,
+      7.56
+    ],
+    "growth": [
+      10.15,
+      2.06,
+      1.37,
+      1.62
+    ],
+    "totalGrowth": 5.05,
+    "rebirth": {
+      "init": [
+        57.07,
+        11.76,
+        7.6,
+        9.3
+      ],
+      "growth": [
+        10.43,
+        2.15,
+        1.39,
+        1.7
+      ],
+      "totalGrowth": 5.23
+    },
+    "img": "https://saneon.online/game/pets/102170.png"
+  },
+  {
+    "no": "5010",
+    "name": "[진]베루루",
+    "family": "베르가 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "베루루 진화",
+    "attrs": [
+      [
+        "화",
+        3
+      ],
+      [
+        "풍",
+        7
+      ]
+    ],
+    "init": [
+      43.64,
+      9.38,
+      5.86,
+      7.65
+    ],
+    "growth": [
+      9.77,
+      2.1,
+      1.31,
+      1.71
+    ],
+    "totalGrowth": 5.13,
+    "rebirth": {
+      "init": [
+        52.81,
+        11.54,
+        6.99,
+        9.38
+      ],
+      "growth": [
+        10.03,
+        2.19,
+        1.33,
+        1.78
+      ],
+      "totalGrowth": 5.3
+    },
+    "img": "https://saneon.online/game/pets/102169.png"
+  },
+  {
+    "no": "5011",
+    "name": "[진]고르고르",
+    "family": "베르가 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "고르고르 진화",
+    "attrs": [
+      [
+        "화",
+        8
+      ],
+      [
+        "풍",
+        2
+      ]
+    ],
+    "init": [
+      36.49,
+      7.93,
+      4.96,
+      6.3
+    ],
+    "growth": [
+      9.64,
+      2.1,
+      1.31,
+      1.67
+    ],
+    "totalGrowth": 5.07,
+    "rebirth": {
+      "init": [
+        50.04,
+        11.06,
+        6.74,
+        8.76
+      ],
+      "growth": [
+        9.9,
+        2.19,
+        1.33,
+        1.73
+      ],
+      "totalGrowth": 5.26
+    },
+    "img": "https://saneon.online/game/pets/102168.png"
+  },
+  {
+    "no": "5012",
+    "name": "[진]노르노르",
+    "family": "베르가 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "노르노르 진화",
+    "attrs": [
+      [
+        "지",
+        3
+      ],
+      [
+        "풍",
+        7
+      ]
+    ],
+    "init": [
+      47.26,
+      9.92,
+      6.65,
+      8.39
+    ],
+    "growth": [
+      9.72,
+      2.04,
+      1.37,
+      1.73
+    ],
+    "totalGrowth": 5.13,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/102167.png"
   },
   {
     "no": "211",
@@ -4426,7 +5873,7 @@
     ],
     "totalGrowth": 4.65,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100335.png"
+    "img": "https://saneon.online/game/pets/100335.png"
   },
   {
     "no": "212",
@@ -4467,7 +5914,7 @@
     ],
     "totalGrowth": 4.71,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100336.png"
+    "img": "https://saneon.online/game/pets/100336.png"
   },
   {
     "no": "213",
@@ -4508,7 +5955,7 @@
     ],
     "totalGrowth": 4.67,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100337.png"
+    "img": "https://saneon.online/game/pets/100337.png"
   },
   {
     "no": "214",
@@ -4545,7 +5992,7 @@
     ],
     "totalGrowth": 4.75,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100338.png"
+    "img": "https://saneon.online/game/pets/100338.png"
   },
   {
     "no": "221",
@@ -4581,7 +6028,7 @@
     ],
     "totalGrowth": 4.77,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100339.png"
+    "img": "https://saneon.online/game/pets/100339.png"
   },
   {
     "no": "222",
@@ -4617,7 +6064,7 @@
     ],
     "totalGrowth": 4.82,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100340.png"
+    "img": "https://saneon.online/game/pets/100340.png"
   },
   {
     "no": "223",
@@ -4648,8 +6095,22 @@
       1.15
     ],
     "totalGrowth": 4.73,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100341.png"
+    "rebirth": {
+      "init": [
+        60.56,
+        12.01,
+        7.68,
+        6.25
+      ],
+      "growth": [
+        11.51,
+        2.28,
+        1.46,
+        1.19
+      ],
+      "totalGrowth": 4.93
+    },
+    "img": "https://saneon.online/game/pets/100341.png"
   },
   {
     "no": "224",
@@ -4685,7 +6146,7 @@
     ],
     "totalGrowth": 4.71,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100342.png"
+    "img": "https://saneon.online/game/pets/100342.png"
   },
   {
     "no": "3027",
@@ -4721,7 +6182,7 @@
     ],
     "totalGrowth": 5.02,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/101944.png"
+    "img": "https://saneon.online/game/pets/101944.png"
   },
   {
     "no": "231",
@@ -4760,7 +6221,7 @@
     ],
     "totalGrowth": 5.07,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100343.png"
+    "img": "https://saneon.online/game/pets/100343.png"
   },
   {
     "no": "232",
@@ -4799,7 +6260,7 @@
     ],
     "totalGrowth": 4.84,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100344.png"
+    "img": "https://saneon.online/game/pets/100344.png"
   },
   {
     "no": "233",
@@ -4838,7 +6299,7 @@
     ],
     "totalGrowth": 4.98,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100345.png"
+    "img": "https://saneon.online/game/pets/100345.png"
   },
   {
     "no": "234",
@@ -4887,7 +6348,7 @@
     ],
     "totalGrowth": 4.96,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100346.png"
+    "img": "https://saneon.online/game/pets/100346.png"
   },
   {
     "no": "2824",
@@ -4923,7 +6384,7 @@
     ],
     "totalGrowth": 4.81,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100884.png"
+    "img": "https://saneon.online/game/pets/100884.png"
   },
   {
     "no": "241",
@@ -4964,7 +6425,7 @@
     ],
     "totalGrowth": 4.59,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100347.png"
+    "img": "https://saneon.online/game/pets/100347.png"
   },
   {
     "no": "242",
@@ -5014,8 +6475,22 @@
       0.65
     ],
     "totalGrowth": 4.54,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100348.png"
+    "rebirth": {
+      "init": [
+        60.95,
+        9.76,
+        9.87,
+        3.22
+      ],
+      "growth": [
+        12.59,
+        2.02,
+        2.04,
+        0.67
+      ],
+      "totalGrowth": 4.72
+    },
+    "img": "https://saneon.online/game/pets/100348.png"
   },
   {
     "no": "243",
@@ -5056,7 +6531,7 @@
     ],
     "totalGrowth": 4.6,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100349.png"
+    "img": "https://saneon.online/game/pets/100349.png"
   },
   {
     "no": "244",
@@ -5097,7 +6572,44 @@
     ],
     "totalGrowth": 4.63,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100350.png"
+    "img": "https://saneon.online/game/pets/100350.png"
+  },
+  {
+    "no": "795",
+    "name": "노보스",
+    "family": "무이 계열",
+    "category": "필드",
+    "ride": true,
+    "riders": [
+      "석기미남",
+      "곰아저씨",
+      "터프소녀",
+      "몸짱아줌마"
+    ],
+    "slots": 5,
+    "grade": "3등급",
+    "obtain": "희귀 - 벽청 지하동굴 8층 (루이)",
+    "attrs": [
+      [
+        "풍",
+        10
+      ]
+    ],
+    "init": [
+      49.26,
+      9.59,
+      8.07,
+      4.02
+    ],
+    "growth": [
+      10.57,
+      2.06,
+      1.73,
+      0.86
+    ],
+    "totalGrowth": 4.65,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/100890.png"
   },
   {
     "no": "251",
@@ -5138,7 +6650,7 @@
     ],
     "totalGrowth": 4.63,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100351.png"
+    "img": "https://saneon.online/game/pets/100351.png"
   },
   {
     "no": "252",
@@ -5177,7 +6689,7 @@
     ],
     "totalGrowth": 4.54,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100352.png"
+    "img": "https://saneon.online/game/pets/100352.png"
   },
   {
     "no": "253",
@@ -5216,8 +6728,22 @@
       0.51
     ],
     "totalGrowth": 4.81,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100353.png"
+    "rebirth": {
+      "init": [
+        65.26,
+        13.15,
+        11.28,
+        2.86
+      ],
+      "growth": [
+        11.92,
+        2.4,
+        2.06,
+        0.52
+      ],
+      "totalGrowth": 4.99
+    },
+    "img": "https://saneon.online/game/pets/100353.png"
   },
   {
     "no": "255",
@@ -5257,7 +6783,7 @@
     ],
     "totalGrowth": 4.7,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100396.png"
+    "img": "https://saneon.online/game/pets/100396.png"
   },
   {
     "no": "797",
@@ -5292,12 +6818,61 @@
     ],
     "totalGrowth": 4.73,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100892.png"
+    "img": "https://saneon.online/game/pets/100892.png"
+  },
+  {
+    "no": "798",
+    "name": "노라키토스",
+    "family": "프라키토스 계열",
+    "category": "필드",
+    "ride": true,
+    "riders": [
+      "남꼬맹이",
+      "석기미남",
+      "어리버리",
+      "불량소년",
+      "곰아저씨",
+      "인디언돌쇠",
+      "여꼬맹이",
+      "물개소녀",
+      "내숭소녀",
+      "귀염둥이",
+      "터프소녀",
+      "몸짱아줌마"
+    ],
+    "slots": 6,
+    "grade": "3등급",
+    "obtain": "희귀 - 용왕의 동굴 7층 (다이노)",
+    "attrs": [
+      [
+        "지",
+        5
+      ],
+      [
+        "풍",
+        5
+      ]
+    ],
+    "init": [
+      66.5,
+      12.64,
+      12.76,
+      3.36
+    ],
+    "growth": [
+      11.28,
+      2.14,
+      2.16,
+      0.57
+    ],
+    "totalGrowth": 4.88,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/100893.png"
   },
   {
     "no": "261",
     "name": "만모",
-    "family": "만모 계열",
+    "family": "아이스만모 계열",
     "category": "필드",
     "ride": true,
     "riders": [
@@ -5333,12 +6908,12 @@
     ],
     "totalGrowth": 4.38,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100355.png"
+    "img": "https://saneon.online/game/pets/100355.png"
   },
   {
     "no": "262",
     "name": "만모르",
-    "family": "만모 계열",
+    "family": "아이스만모 계열",
     "category": "필드",
     "ride": true,
     "riders": [
@@ -5373,13 +6948,27 @@
       0.46
     ],
     "totalGrowth": 4.44,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100356.png"
+    "rebirth": {
+      "init": [
+        71.89,
+        11.47,
+        11.23,
+        2.6
+      ],
+      "growth": [
+        13.13,
+        2.09,
+        2.05,
+        0.48
+      ],
+      "totalGrowth": 4.62
+    },
+    "img": "https://saneon.online/game/pets/100356.png"
   },
   {
     "no": "263",
     "name": "마모나스",
-    "family": "만모 계열",
+    "family": "아이스만모 계열",
     "category": "필드",
     "ride": true,
     "riders": [
@@ -5415,12 +7004,12 @@
     ],
     "totalGrowth": 4.03,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100357.png"
+    "img": "https://saneon.online/game/pets/100357.png"
   },
   {
     "no": "264",
     "name": "만모로스",
-    "family": "만모 계열",
+    "family": "아이스만모 계열",
     "category": "필드",
     "ride": true,
     "riders": [
@@ -5464,12 +7053,12 @@
     ],
     "totalGrowth": 4.24,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100358.png"
+    "img": "https://saneon.online/game/pets/100358.png"
   },
   {
     "no": "801",
     "name": "만모드",
-    "family": "만모 계열",
+    "family": "아이스만모 계열",
     "category": "코스/환생",
     "ride": false,
     "riders": [],
@@ -5496,7 +7085,46 @@
     ],
     "totalGrowth": 4.42,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100896.png"
+    "img": "https://saneon.online/game/pets/100896.png"
+  },
+  {
+    "no": "2232",
+    "name": "아이스만모",
+    "family": "아이스만모 계열",
+    "category": "구입",
+    "ride": true,
+    "riders": [
+      "곰아저씨",
+      "몸짱아줌마"
+    ],
+    "slots": 4,
+    "grade": "일반",
+    "obtain": "VIP샵 페트 탭",
+    "attrs": [
+      [
+        "지",
+        1
+      ],
+      [
+        "수",
+        9
+      ]
+    ],
+    "init": [
+      77.49,
+      11.86,
+      11.42,
+      4.34
+    ],
+    "growth": [
+      13.15,
+      2.01,
+      1.94,
+      0.74
+    ],
+    "totalGrowth": 4.68,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110062.png"
   },
   {
     "no": "271",
@@ -5535,7 +7163,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100359.png"
+    "img": "https://saneon.online/game/pets/100359.png"
   },
   {
     "no": "272",
@@ -5574,7 +7202,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100360.png"
+    "img": "https://saneon.online/game/pets/100360.png"
   },
   {
     "no": "273",
@@ -5613,7 +7241,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100361.png"
+    "img": "https://saneon.online/game/pets/100361.png"
   },
   {
     "no": "274",
@@ -5664,7 +7292,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100362.png"
+    "img": "https://saneon.online/game/pets/100362.png"
   },
   {
     "no": "2267",
@@ -5700,7 +7328,7 @@
     ],
     "totalGrowth": 4.9,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110038.png"
+    "img": "https://saneon.online/game/pets/110038.png"
   },
   {
     "no": "291",
@@ -5739,7 +7367,7 @@
     ],
     "totalGrowth": 5.08,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100367.png"
+    "img": "https://saneon.online/game/pets/100367.png"
   },
   {
     "no": "292",
@@ -5774,7 +7402,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100368.png"
+    "img": "https://saneon.online/game/pets/100368.png"
   },
   {
     "no": "293",
@@ -5813,7 +7441,7 @@
     ],
     "totalGrowth": 5.07,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100369.png"
+    "img": "https://saneon.online/game/pets/100369.png"
   },
   {
     "no": "294",
@@ -5852,7 +7480,7 @@
     ],
     "totalGrowth": 5.18,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100370.png"
+    "img": "https://saneon.online/game/pets/100370.png"
   },
   {
     "no": "2380",
@@ -5890,7 +7518,7 @@
     ],
     "totalGrowth": 5.07,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100905.png"
+    "img": "https://saneon.online/game/pets/100905.png"
   },
   {
     "no": "3022",
@@ -5928,7 +7556,7 @@
     ],
     "totalGrowth": 5.2,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/114446.png"
+    "img": "https://saneon.online/game/pets/114446.png"
   },
   {
     "no": "301",
@@ -5970,8 +7598,22 @@
       1.12
     ],
     "totalGrowth": 5.09,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100371.png"
+    "rebirth": {
+      "init": [
+        59.67,
+        12.5,
+        10.86,
+        6.55
+      ],
+      "growth": [
+        10.5,
+        2.2,
+        1.91,
+        1.15
+      ],
+      "totalGrowth": 5.26
+    },
+    "img": "https://saneon.online/game/pets/100371.png"
   },
   {
     "no": "302",
@@ -6020,7 +7662,7 @@
     ],
     "totalGrowth": 5.05,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100372.png"
+    "img": "https://saneon.online/game/pets/100372.png"
   },
   {
     "no": "303",
@@ -6073,7 +7715,7 @@
     ],
     "totalGrowth": 5.23,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100373.png"
+    "img": "https://saneon.online/game/pets/100373.png"
   },
   {
     "no": "304",
@@ -6128,7 +7770,7 @@
     ],
     "totalGrowth": 5.13,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100374.png"
+    "img": "https://saneon.online/game/pets/100374.png"
   },
   {
     "no": "813",
@@ -6177,7 +7819,7 @@
     ],
     "totalGrowth": 5.15,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100908.png"
+    "img": "https://saneon.online/game/pets/100908.png"
   },
   {
     "no": "2280",
@@ -6226,7 +7868,7 @@
     ],
     "totalGrowth": 5.13,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100909.png"
+    "img": "https://saneon.online/game/pets/100909.png"
   },
   {
     "no": "2349",
@@ -6275,7 +7917,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/115005.png"
+    "img": "https://saneon.online/game/pets/115005.png"
   },
   {
     "no": "3736",
@@ -6315,7 +7957,129 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110042.png"
+    "img": "https://saneon.online/game/pets/110042.png"
+  },
+  {
+    "no": "5021",
+    "name": "[진]오가로스",
+    "family": "모가로스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "오가로스 진화",
+    "attrs": [
+      [
+        "지",
+        6
+      ],
+      [
+        "수",
+        4
+      ]
+    ],
+    "init": [
+      53.88,
+      11.23,
+      9.88,
+      5.88
+    ],
+    "growth": [
+      10.24,
+      2.13,
+      1.88,
+      1.12
+    ],
+    "totalGrowth": 5.13,
+    "rebirth": {
+      "init": [
+        59.94,
+        12.59,
+        11.07,
+        6.55
+      ],
+      "growth": [
+        10.55,
+        2.22,
+        1.95,
+        1.15
+      ],
+      "totalGrowth": 5.32
+    },
+    "img": "https://saneon.online/game/pets/115071.png"
+  },
+  {
+    "no": "5022",
+    "name": "[진]오르곤",
+    "family": "모가로스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "오르곤 진화",
+    "attrs": [
+      [
+        "수",
+        8
+      ],
+      [
+        "화",
+        2
+      ]
+    ],
+    "init": [
+      60.26,
+      12.52,
+      8.31,
+      6.96
+    ],
+    "growth": [
+      11.01,
+      2.29,
+      1.52,
+      1.27
+    ],
+    "totalGrowth": 5.08,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/115072.png"
+  },
+  {
+    "no": "5023",
+    "name": "[진]모가로스",
+    "family": "모가로스 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "모가로스 진화",
+    "attrs": [
+      [
+        "수",
+        2
+      ],
+      [
+        "화",
+        8
+      ]
+    ],
+    "init": [
+      56.36,
+      13.27,
+      8.59,
+      8.1
+    ],
+    "growth": [
+      9.92,
+      2.33,
+      1.51,
+      1.43
+    ],
+    "totalGrowth": 5.27,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/115073.png"
   },
   {
     "no": "311",
@@ -6351,7 +8115,7 @@
     ],
     "totalGrowth": 5.07,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100375.png"
+    "img": "https://saneon.online/game/pets/100375.png"
   },
   {
     "no": "312",
@@ -6383,7 +8147,7 @@
     ],
     "totalGrowth": 5.13,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100376.png"
+    "img": "https://saneon.online/game/pets/100376.png"
   },
   {
     "no": "313",
@@ -6419,7 +8183,7 @@
     ],
     "totalGrowth": 5.23,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100377.png"
+    "img": "https://saneon.online/game/pets/100377.png"
   },
   {
     "no": "315",
@@ -6455,7 +8219,7 @@
     ],
     "totalGrowth": 5.14,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100430.png"
+    "img": "https://saneon.online/game/pets/100430.png"
   },
   {
     "no": "323",
@@ -6496,7 +8260,7 @@
     ],
     "totalGrowth": 4.65,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100381.png"
+    "img": "https://saneon.online/game/pets/100381.png"
   },
   {
     "no": "324",
@@ -6537,7 +8301,7 @@
     ],
     "totalGrowth": 4.61,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100382.png"
+    "img": "https://saneon.online/game/pets/100382.png"
   },
   {
     "no": "325",
@@ -6578,7 +8342,7 @@
     ],
     "totalGrowth": 4.53,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100383.png"
+    "img": "https://saneon.online/game/pets/100383.png"
   },
   {
     "no": "331",
@@ -6619,7 +8383,7 @@
     ],
     "totalGrowth": 4.76,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100384.png"
+    "img": "https://saneon.online/game/pets/100384.png"
   },
   {
     "no": "332",
@@ -6660,7 +8424,7 @@
     ],
     "totalGrowth": 4.7,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100385.png"
+    "img": "https://saneon.online/game/pets/100385.png"
   },
   {
     "no": "333",
@@ -6701,7 +8465,7 @@
     ],
     "totalGrowth": 4.8,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100386.png"
+    "img": "https://saneon.online/game/pets/100386.png"
   },
   {
     "no": "2825",
@@ -6742,7 +8506,7 @@
     ],
     "totalGrowth": 4.95,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100387.png"
+    "img": "https://saneon.online/game/pets/100387.png"
   },
   {
     "no": "2203",
@@ -6778,7 +8542,7 @@
     ],
     "totalGrowth": 4.69,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110037.png"
+    "img": "https://saneon.online/game/pets/110037.png"
   },
   {
     "no": "2204",
@@ -6814,7 +8578,7 @@
     ],
     "totalGrowth": 4.66,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110010.png"
+    "img": "https://saneon.online/game/pets/110010.png"
   },
   {
     "no": "2205",
@@ -6845,8 +8609,22 @@
       0.64
     ],
     "totalGrowth": 4.72,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110011.png"
+    "rebirth": {
+      "init": [
+        65.13,
+        10.93,
+        11.33,
+        3.44
+      ],
+      "growth": [
+        12.37,
+        2.08,
+        2.15,
+        0.65
+      ],
+      "totalGrowth": 4.88
+    },
+    "img": "https://saneon.online/game/pets/110011.png"
   },
   {
     "no": "2222",
@@ -6878,7 +8656,7 @@
     ],
     "totalGrowth": 4.82,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110046.png"
+    "img": "https://saneon.online/game/pets/110046.png"
   },
   {
     "no": "2206",
@@ -6914,7 +8692,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110036.png"
+    "img": "https://saneon.online/game/pets/110036.png"
   },
   {
     "no": "2208",
@@ -6950,7 +8728,7 @@
     ],
     "totalGrowth": 4.88,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110035.png"
+    "img": "https://saneon.online/game/pets/110035.png"
   },
   {
     "no": "2223",
@@ -6986,7 +8764,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110067.png"
+    "img": "https://saneon.online/game/pets/110067.png"
   },
   {
     "no": "2224",
@@ -7022,7 +8800,7 @@
     ],
     "totalGrowth": 5.01,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110112.png"
+    "img": "https://saneon.online/game/pets/110112.png"
   },
   {
     "no": "2225",
@@ -7067,7 +8845,7 @@
     ],
     "totalGrowth": 5.15,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110028.png"
+    "img": "https://saneon.online/game/pets/110028.png"
   },
   {
     "no": "2226",
@@ -7114,7 +8892,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110027.png"
+    "img": "https://saneon.online/game/pets/110027.png"
   },
   {
     "no": "2228",
@@ -7153,7 +8931,7 @@
     ],
     "totalGrowth": 5,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110045.png"
+    "img": "https://saneon.online/game/pets/110045.png"
   },
   {
     "no": "2236",
@@ -7189,7 +8967,7 @@
     ],
     "totalGrowth": 5.01,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110120.png"
+    "img": "https://saneon.online/game/pets/110120.png"
   },
   {
     "no": "2238",
@@ -7229,8 +9007,22 @@
       1.63
     ],
     "totalGrowth": 5.07,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110051.png"
+    "rebirth": {
+      "init": [
+        64.33,
+        13.22,
+        7.62,
+        9.94
+      ],
+      "growth": [
+        10.91,
+        2.24,
+        1.29,
+        1.69
+      ],
+      "totalGrowth": 5.22
+    },
+    "img": "https://saneon.online/game/pets/110051.png"
   },
   {
     "no": "2240",
@@ -7266,7 +9058,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110015.png"
+    "img": "https://saneon.online/game/pets/110015.png"
   },
   {
     "no": "2241",
@@ -7302,7 +9094,7 @@
     ],
     "totalGrowth": 4.98,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110014.png"
+    "img": "https://saneon.online/game/pets/110014.png"
   },
   {
     "no": "2245",
@@ -7341,7 +9133,7 @@
     ],
     "totalGrowth": 5.05,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110012.png"
+    "img": "https://saneon.online/game/pets/110012.png"
   },
   {
     "no": "2246",
@@ -7377,15 +9169,17 @@
     ],
     "totalGrowth": 5.06,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110013.png"
+    "img": "https://saneon.online/game/pets/110013.png"
   },
   {
     "no": "2251",
     "name": "아코로비",
     "family": "아코로비 계열",
     "category": "필드",
-    "ride": false,
-    "riders": [],
+    "ride": true,
+    "riders": [
+      "어리버리"
+    ],
     "slots": 6,
     "grade": "일반",
     "obtain": "하이하모 (294,455) 트위스터 창 소지 시 1레벨",
@@ -7413,7 +9207,7 @@
     ],
     "totalGrowth": 4.96,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110121.png"
+    "img": "https://saneon.online/game/pets/110121.png"
   },
   {
     "no": "2252",
@@ -7430,11 +9224,11 @@
     "attrs": [
       [
         "화",
-        7
+        9
       ],
       [
         "풍",
-        3
+        1
       ]
     ],
     "init": [
@@ -7450,8 +9244,22 @@
       1.62
     ],
     "totalGrowth": 5.24,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110029.png"
+    "rebirth": {
+      "init": [
+        64.68,
+        14.25,
+        7.57,
+        9.94
+      ],
+      "growth": [
+        10.97,
+        2.42,
+        1.28,
+        1.69
+      ],
+      "totalGrowth": 5.39
+    },
+    "img": "https://saneon.online/game/pets/110029.png"
   },
   {
     "no": "2254",
@@ -7491,8 +9299,22 @@
       1.45
     ],
     "totalGrowth": 4.84,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110021.png"
+    "rebirth": {
+      "init": [
+        60.01,
+        12.31,
+        7.63,
+        8.64
+      ],
+      "growth": [
+        10.56,
+        2.17,
+        1.34,
+        1.52
+      ],
+      "totalGrowth": 5.03
+    },
+    "img": "https://saneon.online/game/pets/110021.png"
   },
   {
     "no": "2257",
@@ -7527,7 +9349,7 @@
     ],
     "totalGrowth": 5.07,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110016.png"
+    "img": "https://saneon.online/game/pets/110016.png"
   },
   {
     "no": "2260",
@@ -7561,7 +9383,7 @@
     ],
     "totalGrowth": 5.02,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110017.png"
+    "img": "https://saneon.online/game/pets/110017.png"
   },
   {
     "no": "2263",
@@ -7593,7 +9415,7 @@
     ],
     "totalGrowth": 5.07,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110111.png"
+    "img": "https://saneon.online/game/pets/110111.png"
   },
   {
     "no": "2328",
@@ -7629,7 +9451,93 @@
     ],
     "totalGrowth": 4.92,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110110.png"
+    "img": "https://saneon.online/game/pets/110110.png"
+  },
+  {
+    "no": "2273",
+    "name": "블루문",
+    "family": "블루문 계열",
+    "category": "스페셜",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "디스코드 퀴즈 상품 페트 상자",
+    "attrs": [
+      [
+        "지",
+        1
+      ],
+      [
+        "수",
+        9
+      ]
+    ],
+    "init": [
+      56.75,
+      12.07,
+      7.39,
+      7.74
+    ],
+    "growth": [
+      10.37,
+      2.21,
+      1.35,
+      1.41
+    ],
+    "totalGrowth": 4.97,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110155.png"
+  },
+  {
+    "no": "2856",
+    "name": "그래스테일",
+    "family": "블루문 계열",
+    "category": "구입",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "맘모스 쿠폰 시즌 1",
+    "attrs": [
+      [
+        "지",
+        8
+      ],
+      [
+        "풍",
+        2
+      ]
+    ],
+    "init": [
+      52.81,
+      11.11,
+      7.06,
+      8.69
+    ],
+    "growth": [
+      10.03,
+      2.11,
+      1.34,
+      1.65
+    ],
+    "totalGrowth": 5.1,
+    "rebirth": {
+      "init": [
+        58.66,
+        12.44,
+        7.71,
+        9.79
+      ],
+      "growth": [
+        10.32,
+        2.19,
+        1.36,
+        1.72
+      ],
+      "totalGrowth": 5.27
+    },
+    "img": "https://saneon.online/game/pets/115027.png"
   },
   {
     "no": "2321",
@@ -7668,7 +9576,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110033.png"
+    "img": "https://saneon.online/game/pets/110033.png"
   },
   {
     "no": "2322",
@@ -7704,7 +9612,7 @@
     ],
     "totalGrowth": 5.06,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110053.png"
+    "img": "https://saneon.online/game/pets/110053.png"
   },
   {
     "no": "2325",
@@ -7745,7 +9653,7 @@
     ],
     "totalGrowth": 5.03,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110056.png"
+    "img": "https://saneon.online/game/pets/110056.png"
   },
   {
     "no": "2326",
@@ -7786,7 +9694,7 @@
     ],
     "totalGrowth": 5.11,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110057.png"
+    "img": "https://saneon.online/game/pets/110057.png"
   },
   {
     "no": "2342",
@@ -7822,7 +9730,7 @@
     ],
     "totalGrowth": 5.03,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110148.png"
+    "img": "https://saneon.online/game/pets/110148.png"
   },
   {
     "no": "2407",
@@ -7858,7 +9766,7 @@
     ],
     "totalGrowth": 5.1,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110138.png"
+    "img": "https://saneon.online/game/pets/110138.png"
   },
   {
     "no": "2374",
@@ -7894,7 +9802,115 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110384.png"
+    "img": "https://saneon.online/game/pets/110384.png"
+  },
+  {
+    "no": "2894",
+    "name": "싸이클론",
+    "family": "그외 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트 합성 실패",
+    "attrs": [
+      [
+        "지",
+        7
+      ],
+      [
+        "풍",
+        3
+      ]
+    ],
+    "init": [
+      54.81,
+      12.3,
+      9.49,
+      5.69
+    ],
+    "growth": [
+      10.41,
+      2.34,
+      1.8,
+      1.08
+    ],
+    "totalGrowth": 5.22,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110412.png"
+  },
+  {
+    "no": "2895",
+    "name": "각수",
+    "family": "그외 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트 합성 실패",
+    "attrs": [
+      [
+        "화",
+        2
+      ],
+      [
+        "풍",
+        8
+      ]
+    ],
+    "init": [
+      53.44,
+      11.69,
+      7.36,
+      8.5
+    ],
+    "growth": [
+      10.15,
+      2.22,
+      1.4,
+      1.62
+    ],
+    "totalGrowth": 5.23,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110413.png"
+  },
+  {
+    "no": "2896",
+    "name": "베이클",
+    "family": "그외 계열",
+    "category": "",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "페트 합성 실패",
+    "attrs": [
+      [
+        "지",
+        8
+      ],
+      [
+        "수",
+        2
+      ]
+    ],
+    "init": [
+      58.81,
+      11.91,
+      11.8,
+      3.19
+    ],
+    "growth": [
+      11.17,
+      2.26,
+      2.24,
+      0.61
+    ],
+    "totalGrowth": 5.11,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110414.png"
   },
   {
     "no": "2997",
@@ -7930,7 +9946,7 @@
     ],
     "totalGrowth": 5.13,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/102834.png"
+    "img": "https://saneon.online/game/pets/102834.png"
   },
   {
     "no": "2998",
@@ -7966,7 +9982,7 @@
     ],
     "totalGrowth": 5.21,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/114444.png"
+    "img": "https://saneon.online/game/pets/114444.png"
   },
   {
     "no": "3024",
@@ -8004,7 +10020,7 @@
     ],
     "totalGrowth": 5.22,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110578.png"
+    "img": "https://saneon.online/game/pets/110578.png"
   },
   {
     "no": "3025",
@@ -8019,11 +10035,11 @@
     "attrs": [
       [
         "지",
-        3
+        2
       ],
       [
         "수",
-        7
+        8
       ]
     ],
     "init": [
@@ -8040,7 +10056,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110199.png"
+    "img": "https://saneon.online/game/pets/110199.png"
   },
   {
     "no": "3035",
@@ -8076,7 +10092,7 @@
     ],
     "totalGrowth": 5.18,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110575.png"
+    "img": "https://saneon.online/game/pets/110575.png"
   },
   {
     "no": "3036",
@@ -8112,7 +10128,7 @@
     ],
     "totalGrowth": 5.03,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110544.png"
+    "img": "https://saneon.online/game/pets/110544.png"
   },
   {
     "no": "3037",
@@ -8148,7 +10164,7 @@
     ],
     "totalGrowth": 5.09,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110621.png"
+    "img": "https://saneon.online/game/pets/110621.png"
   },
   {
     "no": "3038",
@@ -8184,7 +10200,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110567.png"
+    "img": "https://saneon.online/game/pets/110567.png"
   },
   {
     "no": "3039",
@@ -8216,7 +10232,7 @@
     ],
     "totalGrowth": 5.15,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110632.png"
+    "img": "https://saneon.online/game/pets/110632.png"
   },
   {
     "no": "3040",
@@ -8252,7 +10268,7 @@
     ],
     "totalGrowth": 5.2,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110631.png"
+    "img": "https://saneon.online/game/pets/110631.png"
   },
   {
     "no": "3041",
@@ -8288,7 +10304,7 @@
     ],
     "totalGrowth": 4.99,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/115075.png"
+    "img": "https://saneon.online/game/pets/115075.png"
   },
   {
     "no": "3042",
@@ -8320,7 +10336,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110638.png"
+    "img": "https://saneon.online/game/pets/110638.png"
   },
   {
     "no": "3043",
@@ -8356,7 +10372,7 @@
     ],
     "totalGrowth": 4.98,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110636.png"
+    "img": "https://saneon.online/game/pets/110636.png"
   },
   {
     "no": "3044",
@@ -8388,7 +10404,7 @@
     ],
     "totalGrowth": 5.21,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110563.png"
+    "img": "https://saneon.online/game/pets/110563.png"
   },
   {
     "no": "2377",
@@ -8398,18 +10414,7 @@
     "ride": true,
     "riders": [
       "불량소년",
-      "물개소녀",
-      "도감으로",
-      "© 2026 네온",
-      "다운로드",
-      "디스코드",
-      "이용약관",
-      "개인정보처리방침",
-      "홈",
-      "서버 안내",
-      "커뮤니티",
-      "게임정보",
-      "내 정보"
+      "물개소녀"
     ],
     "slots": 5,
     "grade": "일반",
@@ -8438,7 +10443,7 @@
     ],
     "totalGrowth": 5.15,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110075.png"
+    "img": "https://saneon.online/game/pets/110075.png"
   },
   {
     "no": "2378",
@@ -8458,14 +10463,7 @@
       "내숭소녀",
       "귀염둥이",
       "터프소녀",
-      "몸짱아줌마",
-      "도감으로",
-      "© 2026 네온",
-      "다운로드",
-      "디스코드",
-      "이용약관",
-      "개인정보처리방침",
-      "홈"
+      "몸짱아줌마"
     ],
     "slots": 5,
     "grade": "일반",
@@ -8490,7 +10488,7 @@
     ],
     "totalGrowth": 4.93,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/101760.png"
+    "img": "https://saneon.online/game/pets/101760.png"
   },
   {
     "no": "2381",
@@ -8526,7 +10524,7 @@
     ],
     "totalGrowth": 4.96,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110022.png"
+    "img": "https://saneon.online/game/pets/110022.png"
   },
   {
     "no": "2383",
@@ -8558,7 +10556,7 @@
     ],
     "totalGrowth": 4.85,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110454.png"
+    "img": "https://saneon.online/game/pets/110454.png"
   },
   {
     "no": "2384",
@@ -8594,7 +10592,7 @@
     ],
     "totalGrowth": 4.83,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110455.png"
+    "img": "https://saneon.online/game/pets/110455.png"
   },
   {
     "no": "2385",
@@ -8630,7 +10628,7 @@
     ],
     "totalGrowth": 4.88,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110456.png"
+    "img": "https://saneon.online/game/pets/110456.png"
   },
   {
     "no": "2386",
@@ -8666,7 +10664,7 @@
     ],
     "totalGrowth": 4.9,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110457.png"
+    "img": "https://saneon.online/game/pets/110457.png"
   },
   {
     "no": "2387",
@@ -8702,7 +10700,7 @@
     ],
     "totalGrowth": 4.92,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/101953.png"
+    "img": "https://saneon.online/game/pets/101953.png"
   },
   {
     "no": "2389",
@@ -8738,7 +10736,43 @@
     ],
     "totalGrowth": 4.93,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/101956.png"
+    "img": "https://saneon.online/game/pets/101956.png"
+  },
+  {
+    "no": "2399",
+    "name": "타이쿠스",
+    "family": "타이쿠스 계열",
+    "category": "구입",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "VIP샵 페트 탭",
+    "attrs": [
+      [
+        "화",
+        1
+      ],
+      [
+        "풍",
+        9
+      ]
+    ],
+    "init": [
+      61.23,
+      12.4,
+      11.47,
+      3.9
+    ],
+    "growth": [
+      11.19,
+      2.27,
+      2.09,
+      0.71
+    ],
+    "totalGrowth": 5.07,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/110518.png"
   },
   {
     "no": "2855",
@@ -8776,7 +10810,7 @@
     ],
     "totalGrowth": 5.06,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/100397.png"
+    "img": "https://saneon.online/game/pets/100397.png"
   },
   {
     "no": "2923",
@@ -8818,43 +10852,7 @@
     ],
     "totalGrowth": 5.19,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110102.png"
-  },
-  {
-    "no": "2856",
-    "name": "그래스테일",
-    "family": "그래스테일 계열",
-    "category": "구입",
-    "ride": false,
-    "riders": [],
-    "slots": 5,
-    "grade": "일반",
-    "obtain": "맘모스 쿠폰 시즌 1",
-    "attrs": [
-      [
-        "지",
-        5
-      ],
-      [
-        "풍",
-        5
-      ]
-    ],
-    "init": [
-      52.81,
-      11.11,
-      7.06,
-      8.69
-    ],
-    "growth": [
-      10.03,
-      2.11,
-      1.34,
-      1.65
-    ],
-    "totalGrowth": 5.1,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/115027.png"
+    "img": "https://saneon.online/game/pets/110102.png"
   },
   {
     "no": "2857",
@@ -8890,7 +10888,7 @@
     ],
     "totalGrowth": 4.9,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110023.png"
+    "img": "https://saneon.online/game/pets/110023.png"
   },
   {
     "no": "2983",
@@ -8933,7 +10931,7 @@
     ],
     "totalGrowth": 4.88,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110019.png"
+    "img": "https://saneon.online/game/pets/110019.png"
   },
   {
     "no": "2984",
@@ -8976,7 +10974,7 @@
     ],
     "totalGrowth": 4.89,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110018.png"
+    "img": "https://saneon.online/game/pets/110018.png"
   },
   {
     "no": "2858",
@@ -9012,7 +11010,7 @@
     ],
     "totalGrowth": 5.06,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110201.png"
+    "img": "https://saneon.online/game/pets/110201.png"
   },
   {
     "no": "2859",
@@ -9048,7 +11046,7 @@
     ],
     "totalGrowth": 4.93,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110048.png"
+    "img": "https://saneon.online/game/pets/110048.png"
   },
   {
     "no": "2912",
@@ -9074,8 +11072,7 @@
       "울보소녀",
       "정글소녀",
       "산적",
-      "툰가",
-      "도감으로"
+      "툰가"
     ],
     "slots": 5,
     "grade": "일반",
@@ -9103,8 +11100,22 @@
       0.51
     ],
     "totalGrowth": 5.03,
-    "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110089.png"
+    "rebirth": {
+      "init": [
+        65.68,
+        13.26,
+        13.2,
+        2.97
+      ],
+      "growth": [
+        11.55,
+        2.33,
+        2.32,
+        0.52
+      ],
+      "totalGrowth": 5.18
+    },
+    "img": "https://saneon.online/game/pets/110089.png"
   },
   {
     "no": "2914",
@@ -9140,7 +11151,7 @@
     ],
     "totalGrowth": 4.93,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110313.png"
+    "img": "https://saneon.online/game/pets/110313.png"
   },
   {
     "no": "2921",
@@ -9176,7 +11187,7 @@
     ],
     "totalGrowth": 4.91,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/101719.png"
+    "img": "https://saneon.online/game/pets/101719.png"
   },
   {
     "no": "2932",
@@ -9212,7 +11223,7 @@
     ],
     "totalGrowth": 4.97,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110641.png"
+    "img": "https://saneon.online/game/pets/110641.png"
   },
   {
     "no": "2933",
@@ -9248,7 +11259,7 @@
     ],
     "totalGrowth": 4.95,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110640.png"
+    "img": "https://saneon.online/game/pets/110640.png"
   },
   {
     "no": "3026",
@@ -9284,7 +11295,43 @@
     ],
     "totalGrowth": 5.07,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/114448.png"
+    "img": "https://saneon.online/game/pets/114448.png"
+  },
+  {
+    "no": "3028",
+    "name": "신룡",
+    "family": "사신 계열",
+    "category": "스페셜",
+    "ride": false,
+    "riders": [],
+    "slots": 5,
+    "grade": "일반",
+    "obtain": "홍보 이벤트",
+    "attrs": [
+      [
+        "지",
+        8
+      ],
+      [
+        "수",
+        2
+      ]
+    ],
+    "init": [
+      54.25,
+      11.84,
+      7.85,
+      7.44
+    ],
+    "growth": [
+      10.31,
+      2.25,
+      1.49,
+      1.41
+    ],
+    "totalGrowth": 5.15,
+    "rebirth": null,
+    "img": "https://saneon.online/game/pets/152138.png"
   },
   {
     "no": "3729",
@@ -9320,6 +11367,6 @@
     ],
     "totalGrowth": 5.05,
     "rebirth": null,
-    "img": "https://neonine.cc/game/pets/110145.png"
+    "img": "https://saneon.online/game/pets/110145.png"
   }
 ]

@@ -14,7 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const BASE = 'https://neonine.cc';
+const BASE = 'https://saneon.online';
 const ROOT = path.join(__dirname, '..');
 const CACHE = path.join(ROOT, 'data', 'neon-cache');
 const OUT = path.join(__dirname, 'neon_pets.json');
@@ -126,7 +126,11 @@ function parseDetail(id, html) {
   if (rideAt >= 0) {
     const sameAt = tk.indexOf('같은 계열', rideAt);
     const infoAt = tk.indexOf('탑승 정보', rideAt);
-    if (infoAt >= 0) for (const t of tk.slice(infoAt + 1, sameAt >= 0 ? sameAt : infoAt + 20)) riders.push(t);
+    // '같은 계열' 섹션이 없는 펫은 바로 페이지 하단('도감으로' 버튼·푸터)이 이어진다 -> 거기서 끊는다.
+    const footAt = tk.indexOf('도감으로', rideAt);
+    const ends = [sameAt, footAt].filter(i => i >= 0);
+    const end = ends.length ? Math.min(...ends) : infoAt + 20;
+    if (infoAt >= 0) for (const t of tk.slice(infoAt + 1, end)) riders.push(t);
   }
 
   // 대표 이미지: alt 가 이름과 같은 첫 /game/pets/ 이미지 (128px)

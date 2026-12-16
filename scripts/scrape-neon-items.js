@@ -15,7 +15,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const BASE = 'https://neonine.cc';
+const BASE = 'https://saneon.online';
 const ROOT = path.join(__dirname, '..');
 const CACHE = path.join(ROOT, 'data', 'neon-cache');
 const OUT = path.join(ROOT, 'neon-items.json');
